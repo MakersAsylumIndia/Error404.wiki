@@ -1,4 +1,3 @@
-Here’s a GitHub Wiki-style **Day 4 Log** you can copy into your project wiki:
 
 ---
 
@@ -51,5 +50,3 @@ The first test drink made by the BarBot was a **Mango Lemon** mix – simple, re
 * Prepare for demonstration and feedback
 
 ---
-
-Let me know if you want this formatted as a Markdown `.md` file for direct upload to GitHub or integrated with your existing repo structure.
