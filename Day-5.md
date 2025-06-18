@@ -1,0 +1,1 @@
+![soldering wires](https://lh3.googleusercontent.com/pw/AP1GczOZYz4wJ38pKXmE1PVnWJ4e_txTrcr1dFaEFyHlQw1fnKMTyp45Pv_2GFau_DwauDCkQRXknDe0NFjqSk6jJwla9f0FX7o256p1toz-8ahhEZlvRd_8IPZ28YhFO7IX68WCAUT9507OzGIJtfRx6-EG=w1420-h1894-s-no?authuser=0)
