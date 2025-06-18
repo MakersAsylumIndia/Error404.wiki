@@ -7,7 +7,6 @@
 Today began with meticulous circuit work — one team member spent **over an hour soldering all the joints** on the PCB to ensure reliable connections for the final assembly. Every wire was pre-joined and properly aligned before soldering to maintain neatness and avoid short circuits.
 
 ![soldering wires](https://lh3.googleusercontent.com/pw/AP1GczOZYz4wJ38pKXmE1PVnWJ4e_txTrcr1dFaEFyHlQw1fnKMTyp45Pv_2GFau_DwauDCkQRXknDe0NFjqSk6jJwla9f0FX7o256p1toz-8ahhEZlvRd_8IPZ28YhFO7IX68WCAUT9507OzGIJtfRx6-EG=w1420-h1894-s-no?authuser=0)
-![joining all wires properly before soldering](https://lh3.googleusercontent.com/pw/AP1GczPfFMCijvQ6AX28WMgzQFWbSSeXAuan1a5FSpzggCN0GnBLS2UOMPbz11_M2DYIsg17Cf5dTPP-YndiwIPoWBlHF8FSfQaIVKv7radc0wLU9vQfRphH47o09iDE8nRoOe3RvmaI_JCF2QxA6GOTqESp=w1420-h1894-s-no?authuser=0)
 
 ---
 
